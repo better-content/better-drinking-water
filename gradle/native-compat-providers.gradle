@@ -27,9 +27,10 @@ def inputs = [
     [directory: directory, coordinate: "bettercontent.native.compat.local:${spec.artifact}:${sha}"]
 }
 repositories {
-    flatDir {
-        dirs inputs.collect { it.directory }
-        content { includeGroup('bettercontent.native.compat.local') }
+    // These SHA-addressed coordinates exist only in the local fixture snapshots.
+    exclusiveContent {
+        forRepository { flatDir { dirs inputs.collect { it.directory } } }
+        filter { includeGroup('bettercontent.native.compat.local') }
     }
 }
 dependencies {
