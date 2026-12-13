@@ -30,7 +30,13 @@ repositories {
     // These SHA-addressed coordinates exist only in the local fixture snapshots.
     exclusiveContent {
         forRepository { flatDir { dirs inputs.collect { it.directory } } }
-        filter { includeGroup('bettercontent.native.compat.local') }
+        // Only raw snapshots live here. ForgeGradle supplies the mapped versions.
+        filter {
+            inputs.each { input ->
+                def (group, artifact, version) = input.coordinate.split(':')
+                includeVersion(group, artifact, version)
+            }
+        }
     }
 }
 dependencies {
