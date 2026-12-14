@@ -69,14 +69,14 @@ minecraft {
     }
 }
 
-// Only the exact reviewed KC 1.6.0 archive can supply native drink bytecode.
+// Only the exact reviewed KC 1.7.0 archive can supply native drink bytecode.
 val kcPath = providers.gradleProperty("kaleidoscopeJar").orNull
-    ?: throw GradleException("Bind pinned KC 1.6.0 via -PkaleidoscopeJar=/absolute/path")
+    ?: throw GradleException("Bind pinned KC 1.7.0 via -PkaleidoscopeJar=/absolute/path")
 val kcBytes = file(kcPath).takeIf { it.isFile }?.readBytes()
     ?: throw GradleException("Missing pinned KC input: $kcPath")
 val kcHash = MessageDigest.getInstance("SHA-256").digest(kcBytes)
     .joinToString("") { "%02x".format(it) }
-check(kcHash == "0eee5579b36746825d6586c65051d9e68fc84178a19dec4372fc9d64b8629d62") {
+check(kcHash == "18748b04e951ba42b6850716c16e315d4cc8b33a6f7b76e3d9f1c27b74fdd8c9") {
     "Different KC archive is not the reviewed native drink provider: $kcHash"
 }
 val kcDirectory = file(".gradle/kc-provider/$kcHash").apply { mkdirs() }
@@ -128,21 +128,21 @@ dependencies {
     compileOnly(fg.deobf("curse.maven:ars-nouveau-401955:6688854"))
     compileOnly(fg.deobf("curse.maven:hyle-609850:7736352"))
     compileOnly(fg.deobf("curse.maven:thirst-was-taken-679270:6660408"))
-    compileOnly(fg.deobf("curse.maven:cold-sweat-506194:7893262"))
-    compileOnly(fg.deobf("curse.maven:pollution-of-the-realms-269973:8554528"))
+    compileOnly(fg.deobf("curse.maven:cold-sweat-506194:9391559"))
+    compileOnly(fg.deobf("curse.maven:pollution-of-the-realms-269973:9919400"))
     compileOnly(fg.deobf("curse.maven:little-logistics-570050:4799459"))
     compileOnly(fg.deobf("curse.maven:weather-storms-tornadoes-237746:5244118"))
     compileOnly(fg.deobf("curse.maven:creativecore-257814:7649757"))
     compileOnly(fg.deobf("curse.maven:ambientsounds-254284:7550220"))
     compileOnly(fg.deobf("curse.maven:oculus-581495:6020952"))
-    compileOnly(fg.deobf("curse.maven:sophisticated-core-618298:7916595"))
-    compileOnly(fg.deobf("curse.maven:sophisticated-storage-619320:7973265"))
-    compileOnly(fg.deobf("curse.maven:sophisticated-backpacks-422301:7916619"))
+    compileOnly(fg.deobf("curse.maven:sophisticated-core-618298:10158083"))
+    compileOnly(fg.deobf("curse.maven:sophisticated-storage-619320:10219308"))
+    compileOnly(fg.deobf("curse.maven:sophisticated-backpacks-422301:10219307"))
     compileOnly(fg.deobf("curse.maven:curios-api-309927:6418456"))
-    compileOnly(fg.deobf("curse.maven:mantle-74924:7563777"))
-    compileOnly(fg.deobf("curse.maven:tinkers-construct-74072:7449219"))
-    runtimeOnly(fg.deobf("curse.maven:tinkers-construct-74072:7449219"))
-    runtimeOnly(fg.deobf("curse.maven:mantle-74924:7563777"))
+    compileOnly(fg.deobf("curse.maven:mantle-74924:9446748"))
+    compileOnly(fg.deobf("curse.maven:tinkers-construct-74072:8944121"))
+    runtimeOnly(fg.deobf("curse.maven:tinkers-construct-74072:8944121"))
+    runtimeOnly(fg.deobf("curse.maven:mantle-74924:9446748"))
     compileOnly(fg.deobf("curse.maven:polymorph-388800:6450982"))
     compileOnly(fg.deobf("curse.maven:architectury-api-419699:5137938"))
     compileOnly(fg.deobf("curse.maven:epic-fight-mod-405076:8049910"))
@@ -156,7 +156,7 @@ dependencies {
     runtimeOnly(fg.deobf("curse.maven:thirst-was-taken-679270:6660408"))
     runtimeOnly(fg.deobf("curse.maven:curios-api-309927:6418456"))
     runtimeOnly(fg.deobf("curse.maven:architectury-api-419699:5137938"))
-    runtimeOnly(fg.deobf("curse.maven:farmers-delight-398521:8007609"))
+    runtimeOnly(fg.deobf("curse.maven:farmers-delight-398521:8765179"))
     runtimeOnly(fg.deobf("curse.maven:farmers-respite-551453:5543547"))
     compileOnly(fg.deobf("curse.maven:brewin-and-chewin-637808:6237884"))
     runtimeOnly(fg.deobf("curse.maven:brewin-and-chewin-637808:6237884"))

@@ -3439,11 +3439,6 @@
       "source": "Minecraft 1.20.1 Items; WaterSources"
     },
     {
-      "id": "moreartifacts:recall_potion",
-      "reason": "Manual only: teleport utility potion completion action.",
-      "source": "moreartifacts-1.5.5 MAItems/RecallPotionItem"
-    },
-    {
       "id": "supplementaries:jar",
       "reason": "Manual only: NBT fluid contents and JarItem's contained-fluid consumption are dynamic, not a static finite drink profile.",
       "source": "supplementaries-3.1.43 ModRegistry.JAR_ITEM/JarItem"
