@@ -75,9 +75,13 @@ fruit('white_apple','aether:white_apple',1,'eeefce','cloudwhite_remedy',[effect(
 fruit('firethorn','goety:firethorn_berries',2,'ec6325','firethorn_guard',[effect('fire_resistance')])
 fruit('coconut','natures_spirit:coconut_half',2,'e7dfc7','palmshelter_cordial',[effect('water_breathing')])
 fruit('olive','natures_spirit:olives',2,'778331','groveguard_tonic',[effect('resistance')])
-# Olives are lipid-bearing fruit, not a new sugar source.
-rows[-2]['nutrition']={'fats':.025}; rows[-1]['nutrition']={'fats':.025}
-add('coconut_milk','natures_spirit:coconut_half',2,'eee8d7',group='fats',process='milk')
+# Keep the shipped unsweetened fruit profiles for optional Nature's Spirit.
+add('coconut_milk','natures_spirit:coconut_half',2,'eee8d7',process='milk')
+for row in rows[-3:]: row['nutrition']={'fruits':.025}
+# Same fruit portions and specialist brews for the Regions Unexplored provider.
+fruit('salmonberry','regions_unexplored:salmonberry',2,'e88046','salmonberry_cordial',[effect('water_breathing')])
+fruit('duskmelon','regions_unexplored:duskmelon_slice',2,'9048a1','duskmelon_tonic',[effect('resistance')])
+fruit('earlight','regions_unexplored:hanging_earlight_fruit',1,'71dacb','earlight_kvass',[effect('farmersdelight:comfort')])
 
 # Vegetable and grain bases; no sugar-only nutrition invention for leaves/herbs.
 for plant,ingredient,count,colour,brew,fx,action,native,process in [
@@ -110,7 +114,7 @@ for plant,ingredient,count,colour,brew,fx,action,native,process in [
         add(brew,colour=colour,group=group,effects=fx,action=action,base=plain,agent='#better_drinking_water:safe_starter_flowers',native=native,process='primary')
     coverage.append(dict(plant=plant,ingredient=ingredient,portion=count,plain=NS+plain,brew=native or NS+brew))
 # Pumpkin seed milk is a distinct processed seed preparation, not raw pumpkin juice.
-add('pumpkin_seed_milk','minecraft:pumpkin_seeds',2,'e7d9b0',group='fats',process='milk')
+add('pumpkin_seed_milk','minecraft:pumpkin_seeds',2,'e7d9b0',group='vegetables',process='milk')
 
 for name,ingredient,colour,fx,action in [
  ('lemongrass_infusion','ubesdelight:lemongrass','b3ce51',[effect('farmersdelight:comfort')],'none'),

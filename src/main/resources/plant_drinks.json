@@ -1475,6 +1475,133 @@
       "role": "hydration_plus"
     },
     {
+      "name": "salmonberry_juice",
+      "item": "better_drinking_water:salmonberry_juice",
+      "ingredient": "regions_unexplored:salmonberry",
+      "count": 2,
+      "colour": "e88046",
+      "food": 1,
+      "nutrition": {
+        "fruits": 0.025,
+        "sugar": 0.0125
+      },
+      "mods": [
+        "regions_unexplored"
+      ],
+      "process": "juice",
+      "base": null,
+      "agent": null,
+      "unsafe": false,
+      "native_profile": null,
+      "role": "hydration_plus"
+    },
+    {
+      "name": "salmonberry_cordial",
+      "item": "better_drinking_water:salmonberry_cordial",
+      "ingredient": null,
+      "count": 1,
+      "colour": "e88046",
+      "food": 1,
+      "nutrition": {
+        "fruits": 0.025,
+        "sugar": 0.0125
+      },
+      "mods": [
+        "regions_unexplored"
+      ],
+      "process": "primary",
+      "base": "salmonberry_juice",
+      "agent": "#better_drinking_water:safe_starter_flowers",
+      "unsafe": false,
+      "native_profile": null,
+      "role": "buff"
+    },
+    {
+      "name": "duskmelon_juice",
+      "item": "better_drinking_water:duskmelon_juice",
+      "ingredient": "regions_unexplored:duskmelon_slice",
+      "count": 2,
+      "colour": "9048a1",
+      "food": 1,
+      "nutrition": {
+        "fruits": 0.025,
+        "sugar": 0.0125
+      },
+      "mods": [
+        "regions_unexplored"
+      ],
+      "process": "juice",
+      "base": null,
+      "agent": null,
+      "unsafe": false,
+      "native_profile": null,
+      "role": "hydration_plus"
+    },
+    {
+      "name": "duskmelon_tonic",
+      "item": "better_drinking_water:duskmelon_tonic",
+      "ingredient": null,
+      "count": 1,
+      "colour": "9048a1",
+      "food": 1,
+      "nutrition": {
+        "fruits": 0.025,
+        "sugar": 0.0125
+      },
+      "mods": [
+        "regions_unexplored"
+      ],
+      "process": "primary",
+      "base": "duskmelon_juice",
+      "agent": "#better_drinking_water:safe_starter_flowers",
+      "unsafe": false,
+      "native_profile": null,
+      "role": "buff"
+    },
+    {
+      "name": "earlight_juice",
+      "item": "better_drinking_water:earlight_juice",
+      "ingredient": "regions_unexplored:hanging_earlight_fruit",
+      "count": 1,
+      "colour": "71dacb",
+      "food": 1,
+      "nutrition": {
+        "fruits": 0.025,
+        "sugar": 0.0125
+      },
+      "mods": [
+        "regions_unexplored"
+      ],
+      "process": "juice",
+      "base": null,
+      "agent": null,
+      "unsafe": false,
+      "native_profile": null,
+      "role": "hydration_plus"
+    },
+    {
+      "name": "earlight_kvass",
+      "item": "better_drinking_water:earlight_kvass",
+      "ingredient": null,
+      "count": 1,
+      "colour": "71dacb",
+      "food": 1,
+      "nutrition": {
+        "fruits": 0.025,
+        "sugar": 0.0125
+      },
+      "mods": [
+        "farmersdelight",
+        "regions_unexplored"
+      ],
+      "process": "primary",
+      "base": "earlight_juice",
+      "agent": "#better_drinking_water:safe_starter_flowers",
+      "unsafe": false,
+      "native_profile": null,
+      "role": "buff"
+    },
+    {
       "name": "carrot_juice",
       "item": "better_drinking_water:carrot_juice",
       "ingredient": "minecraft:carrot",
@@ -2707,6 +2834,27 @@
       "portion": 2,
       "plain": "better_drinking_water:olive_juice",
       "brew": "better_drinking_water:groveguard_tonic"
+    },
+    {
+      "plant": "salmonberry",
+      "ingredient": "regions_unexplored:salmonberry",
+      "portion": 2,
+      "plain": "better_drinking_water:salmonberry_juice",
+      "brew": "better_drinking_water:salmonberry_cordial"
+    },
+    {
+      "plant": "duskmelon",
+      "ingredient": "regions_unexplored:duskmelon_slice",
+      "portion": 2,
+      "plain": "better_drinking_water:duskmelon_juice",
+      "brew": "better_drinking_water:duskmelon_tonic"
+    },
+    {
+      "plant": "earlight",
+      "ingredient": "regions_unexplored:hanging_earlight_fruit",
+      "portion": 1,
+      "plain": "better_drinking_water:earlight_juice",
+      "brew": "better_drinking_water:earlight_kvass"
     },
     {
       "plant": "carrot",

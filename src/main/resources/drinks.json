@@ -536,6 +536,64 @@
       "serving_mb": 250
     },
     {
+      "id": "better_drinking_water:duskmelon_juice",
+      "hydration": 3,
+      "quenching": 4,
+      "remainder": "minecraft:glass_bottle",
+      "effects": [],
+      "action": "none",
+      "source": "Plant matrix v1; 250 mB; authored conservative dose, native specialist profile retained where indicated; hydration basis: JUICE_MILK per 250 mB",
+      "hydration_class": "JUICE_MILK",
+      "serving_mb": 250
+    },
+    {
+      "id": "better_drinking_water:duskmelon_tonic",
+      "hydration": 3,
+      "quenching": 4,
+      "remainder": "minecraft:glass_bottle",
+      "effects": [
+        {
+          "id": "minecraft:resistance",
+          "duration": 1200,
+          "amplifier": 0,
+          "chance": 1
+        }
+      ],
+      "action": "none",
+      "source": "Plant matrix v1; 250 mB; authored conservative dose, native specialist profile retained where indicated; hydration basis: JUICE_MILK per 250 mB",
+      "hydration_class": "JUICE_MILK",
+      "serving_mb": 250
+    },
+    {
+      "id": "better_drinking_water:earlight_juice",
+      "hydration": 3,
+      "quenching": 4,
+      "remainder": "minecraft:glass_bottle",
+      "effects": [],
+      "action": "none",
+      "source": "Plant matrix v1; 250 mB; authored conservative dose, native specialist profile retained where indicated; hydration basis: JUICE_MILK per 250 mB",
+      "hydration_class": "JUICE_MILK",
+      "serving_mb": 250
+    },
+    {
+      "id": "better_drinking_water:earlight_kvass",
+      "hydration": 3,
+      "quenching": 4,
+      "remainder": "minecraft:glass_bottle",
+      "effects": [
+        {
+          "id": "farmersdelight:comfort",
+          "duration": 1200,
+          "amplifier": 0,
+          "chance": 1
+        }
+      ],
+      "action": "none",
+      "source": "Plant matrix v1; 250 mB; authored conservative dose, native specialist profile retained where indicated; hydration basis: JUICE_MILK per 250 mB",
+      "hydration_class": "JUICE_MILK",
+      "serving_mb": 250
+    },
+    {
       "id": "better_drinking_water:embergold_tonic",
       "hydration": 3,
       "quenching": 4,
@@ -1323,6 +1381,35 @@
     },
     {
       "id": "better_drinking_water:rose_hip_juice",
+      "hydration": 3,
+      "quenching": 4,
+      "remainder": "minecraft:glass_bottle",
+      "effects": [],
+      "action": "none",
+      "source": "Plant matrix v1; 250 mB; authored conservative dose, native specialist profile retained where indicated; hydration basis: JUICE_MILK per 250 mB",
+      "hydration_class": "JUICE_MILK",
+      "serving_mb": 250
+    },
+    {
+      "id": "better_drinking_water:salmonberry_cordial",
+      "hydration": 3,
+      "quenching": 4,
+      "remainder": "minecraft:glass_bottle",
+      "effects": [
+        {
+          "id": "minecraft:water_breathing",
+          "duration": 1200,
+          "amplifier": 0,
+          "chance": 1
+        }
+      ],
+      "action": "none",
+      "source": "Plant matrix v1; 250 mB; authored conservative dose, native specialist profile retained where indicated; hydration basis: JUICE_MILK per 250 mB",
+      "hydration_class": "JUICE_MILK",
+      "serving_mb": 250
+    },
+    {
+      "id": "better_drinking_water:salmonberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
